@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Auction.API/Auction.API.csproj" />
+  <Project Path="Auction.Core/Auction.Core.csproj" />
+  <Project Path="Auction.Data/Auction.Data.csproj" />
+</Solution>
